@@ -35,6 +35,8 @@ endtask
 // STEP 5: Apply inputs and test
 initial
 begin
+    $dumpfile("traffic.vcd");
+    $dumpvars(0, tb_traffic_light);
 
     // Initialize
     clk = 0;
@@ -88,9 +90,6 @@ begin
     
     $display("TRAFFIC LIGHT FSM TEST COMPLETED");
     $finish;
-    
-    $dumpfile("traffic.vcd");
-    $dumpvars(0, tb_traffic_light);
-end
+    end
 
 endmodule
